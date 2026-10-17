@@ -1,0 +1,16 @@
+name: Idea
+description: A new tool, or a change to one.
+labels: [idea]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: The tool it changes. Leave empty for a new tool.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What it should do, and the moment you'd reach for it.
+    validations:
+      required: true

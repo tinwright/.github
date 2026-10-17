@@ -1,0 +1,26 @@
+name: Bug
+description: A tool doesn't work the way its page says.
+labels: [bug]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: Its name, as on the catalog site.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Your browser, operating system or Claude Code version, and the tool's version if it has one.
+  - type: markdown
+    attributes:
+      value: Please leave out anything private, such as work links, names or tokens. For a security problem, use the Security tab instead.
