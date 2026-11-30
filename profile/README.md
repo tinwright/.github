@@ -3,7 +3,7 @@
 Small, free, open-source tools, made the way a tinwright made pots and lanterns: one at a time, by
 hand, to do one job well.
 
-Browse them all at **[tinwright.github.io](https://tinwright.github.io)**, in English, French and
+Browse them all at **[https://tinwright.dev/](https://tinwright.dev/)**, in English, French and
 Spanish.
 
 Each kind of tool has its own workshop: a repository with a catalog site, real tests, and a guide
